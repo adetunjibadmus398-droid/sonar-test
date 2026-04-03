@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git ' // Use your Git repository URL
+                git 'https://github.com/adetunjibadmus398-droid/sonar-test.git' // Use your Git repository URL
             }
         }
         
